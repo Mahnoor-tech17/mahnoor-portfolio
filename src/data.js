@@ -31,6 +31,12 @@ export const projects = [
     live: 'https://fixpoint-mahnoor.vercel.app/', github: 'https://github.com/Mahnoor-tech17/FixPoint',
   },
   {
+    title: 'Zyro Lead Finder', tag: 'Web application', color: '#ffb547', glow: 'rgba(255,181,71,.38)',
+    points: ['Lead finder for discovering businesses to contact on WhatsApp', 'React frontend with an Express and MongoDB backend', 'Background job processing with BullMQ and Redis'],
+    stack: ['MERN', 'BullMQ', 'Redis'],
+    live: 'https://zyro-mahnoor.vercel.app/', github: '',
+  },
+  {
     title: 'StyleHive', tag: 'In progress', color: '#f06bf0', glow: 'rgba(240,107,240,.38)',
     points: ['Fashion and lifestyle e-commerce store', 'JWT auth, role-based access, catalog, cart and orders', 'REST APIs and Mongoose schemas in MVC structure'],
     stack: ['MongoDB', 'Express', 'React', 'Node'],
@@ -53,5 +59,5 @@ export const faq = [
   { q: 'What do you build?', a: 'Full-stack web applications with the MERN stack, from React interfaces to Express APIs and MongoDB schemas, plus AI features using Python and FastAPI.' },
   { q: 'Which technologies do you work with?', a: 'React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Python, FastAPI, Git and GitHub.' },
   { q: 'Are you available for full-time roles?', a: 'Yes. I’m open to full-stack roles. The fastest way to reach me is WhatsApp or email.' },
-  { q: 'Can I see your work?', a: 'Yes. PoseFit and FixPoint have live demos, and all projects are on my GitHub profile.' },
+  { q: 'Can I see your work?', a: 'Yes. PoseFit, FixPoint and Zyro Lead Finder have live demos, and all projects are on my GitHub profile.' },
 ];
