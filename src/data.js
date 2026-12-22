@@ -22,7 +22,7 @@ export const projects = [
     title: 'PoseFit', tag: 'Final year project', color: '#38d9f5', glow: 'rgba(56,217,245,.4)',
     points: ['Webcam posture detection and form feedback with MediaPipe', 'AI diet plan generator with Python, Scikit-learn and FastAPI', 'Fitness chatbot on the Grok API, plus an admin dashboard'],
     stack: ['MERN', 'MediaPipe', 'FastAPI'],
-    live: 'https://posefit-web.vercel.app/', github: 'https://github.com/Mahnoor-tech17/FYproject',
+    live: 'https://posefit-web.vercel.app/', github: 'https://github.com/Mahnoor-tech17/posefit',
   },
   {
     title: 'FixPoint', tag: 'Web application', color: '#2ee6a0', glow: 'rgba(46,230,160,.38)',
@@ -34,13 +34,13 @@ export const projects = [
     title: 'SEOLens', tag: 'Web application', color: '#9d8cff', glow: 'rgba(157,140,255,.4)',
     points: ['Website audit tool that crawls your site and shows evidence', 'Checks SEO, performance, accessibility, content, mobile usability and security', 'Explains what to fix first'],
     stack: ['SEO audit', 'Web crawler'],
-    live: 'https://seolens-mahnoor.vercel.app/', github: '',
+    live: 'https://seolens-mahnoor.vercel.app/', github: 'https://github.com/Mahnoor-tech17/seolens',
   },
   {
     title: 'Zyro Lead Finder', tag: 'Web application', color: '#ffb547', glow: 'rgba(255,181,71,.38)',
     points: ['Lead finder for discovering businesses to contact on WhatsApp', 'React frontend with an Express and MongoDB backend', 'Background job processing with BullMQ and Redis'],
     stack: ['MERN', 'BullMQ', 'Redis'],
-    live: 'https://zyro-mahnoor.vercel.app/', github: '',
+    live: 'https://zyro-mahnoor.vercel.app/', github: 'https://github.com/Mahnoor-tech17/zyro',
   },
   {
     title: 'StyleHive', tag: 'In progress', color: '#f06bf0', glow: 'rgba(240,107,240,.38)',
