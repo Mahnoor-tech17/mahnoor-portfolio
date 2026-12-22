@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import useReveal from '../hooks/useReveal.js';
 
 const svg = `<svg viewBox="0 0 400 533" preserveAspectRatio="xMidYMax slice" aria-label="Floating code windows glowing in lime light">
@@ -41,31 +40,20 @@ const svg = `<svg viewBox="0 0 400 533" preserveAspectRatio="xMidYMax slice" ari
 <circle cx="64" cy="150" r="1.6" fill="#c8f23c" opacity=".6"/><circle cx="338" cy="168" r="1.4" fill="#c8f23c" opacity=".5"/><circle cx="300" cy="128" r="1.2" fill="#fff" opacity=".5"/><circle cx="108" cy="190" r="1.2" fill="#fff" opacity=".4"/><circle cx="360" cy="500" r="1.4" fill="#fff" opacity=".4"/>
 </svg>`;
 
-// The picture stays in this browser only. To make it permanent, put your image in
-// client/public/me.jpg and set PHOTO below to '/me.jpg'.
+// To show your photo, put it in public/me.jpg and set PHOTO below to '/me.jpg'.
 const PHOTO = '';
 
 export default function MagCard() {
-  const [img, setImg] = useState(PHOTO);
   const ref = useReveal();
-  const pick = (e) => {
-    const f = e.target.files[0];
-    if (!f) return;
-    const r = new FileReader();
-    r.onload = () => setImg(r.result);
-    r.readAsDataURL(f);
-  };
   return (
-    <label className="mag rv" ref={ref} title="Click to use your own picture">
-      {img ? <img src={img} alt="Mahnoor Zahoor" /> : (
+    <div className="mag rv" ref={ref} style={{ cursor: 'default' }}>
+      {PHOTO ? <img src={PHOTO} alt="Mahnoor Zahoor" /> : (
         <>
           <span className="tt">Web<br />Developer</span>
           <span className="pm">PREMIUM MAGAZINE</span>
           <div className="svgwrap" dangerouslySetInnerHTML={{ __html: svg }} />
-          <small>Click to use your own picture</small>
         </>
       )}
-      <input type="file" accept="image/*" hidden onChange={pick} />
-    </label>
+    </div>
   );
 }
